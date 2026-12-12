@@ -25,7 +25,7 @@
     a { color:var(--link); text-underline-offset:.2em; }
     a:hover { text-decoration-thickness:.12em; }
     a:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
-    article > a { display:inline-block; padding-block:.55em; }
+    article > a { display:inline-block; padding-block:.55em; min-height:24px; }
     ::selection { background:var(--select); color:var(--text); }
   </style>
 </head>
@@ -35,39 +35,71 @@
     <a href="#en" lang="en" hreflang="en">Read in English</a>
     <h1>Муркин дозор <span>Политика конфиденциальности</span></h1>
     <time datetime="2026-12-12">12 декабря 2026 года</time>
-    <p>Разработчик игры «Муркин дозор» (Kitten Watch, ru.kava.catcatgo) — Николай Кондрашин. По вопросам о данных пишите на <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
-    <p>Для кампании не нужно создавать аккаунт у разработчика. В игре нет рекламы. Разработчик не ведёт собственный сервер игровых профилей и не продаёт данные игроков.</p>
-    <h2>Что хранится на устройстве</h2>
-    <p>Игра сохраняет этапы, звёзды, рыбки, тренировки, снаряжение, выбор персонажа и настроек, чтобы вы могли продолжить игру. Файлы профиля и предыдущая копия находятся в хранилище приложения. Они остаются там до перезаписи или удаления. Чтобы убрать их, очистите данные игры в настройках Android или удалите игру. Несинхронизированный прогресс при этом будет потерян.</p>
-    <h2>Покупки через Google Play</h2>
-    <p>В версиях с подключённым магазином игра обращается к Google Play за ценами и сведениями о купленных товарах, в том числе при возврате в игру. Google обрабатывает платёж. Игра получает идентификатор товара, статус, цифровую подпись и токен покупки. Они нужны для проверки на устройстве, подтверждения покупки в Google Play и восстановления доступа к товару.</p>
-    <p>Игра не получает номер карты или пароль Google и не сохраняет токены покупок в файле профиля. Удаление игры не удаляет заказы в Google Play. Порядок хранения данных об операциях определяет Google.</p>
-    <h2>Сохранения в Google Play Играх</h2>
-    <p>Этот раздел относится к версиям с подключёнными Google Play Играми. Сервис может автоматически выполнить вход, обработать игровой псевдоним, аватар и идентификатор игрока, собрать диагностические данные и статистику работы сервиса. Для связи сохранения с игроком игра хранит на устройстве хеш идентификатора.</p>
-    <p>Если включить синхронизацию, игра передаёт Google по защищённому соединению прогресс кампании, звёзды, рыбки, тренировки, выбранные облики и усиления, инвентарь, экипировку, отметки о защите вещей и осколки. Это позволяет продолжить игру на другом устройстве. В облачную копию не входят токены покупок и настройки звука.</p>
-    <p>Отключение синхронизации останавливает обновление копии. Чтобы удалить прогресс, отключите синхронизацию на своих устройствах, очистите локальные данные и <a href="https://support.google.com/googleplay/answer/9130646?hl=ru">удалите данные этой игры в профиле Google Play Игр</a>. Google обрабатывает данные своих сервисов в соответствии со своей <a href="https://policies.google.com/privacy?hl=ru">политикой конфиденциальности</a>.</p>
-    <h2>Внешние страницы и письма</h2>
-    <p>Ссылки на внешние сайты открываются только по вашему нажатию. Сайт может получить сетевой адрес и сведения браузера по собственным правилам. Ссылка на Boosty, если она доступна, предназначена для добровольной поддержки разработчика. Она не открывает игровые предметы и не даёт преимуществ в игре.</p>
-    <p>Если вы напишете разработчику, он получит ваш адрес, текст и вложения через Gmail. Переписка используется для ответа и хранится, пока нужна для решения вопроса или выполнения требований закона. Для запроса на удаление переписки напишите с того же адреса. Не отправляйте пароли и банковские реквизиты.</p>
+    <h2>Кто отвечает за данные</h2>
+    <p>«Муркин дозор» (Kitten Watch, ru.kava.catcatgo) — игра Николая Кондрашина. Основной текст описывает версию 3.5. Особенности версии 3.4 указаны ниже.</p>
+    <p>Для кампании не нужен аккаунт. В игре нет рекламы и аналитики игрового процесса. Игра не запрашивает рекламный идентификатор. У разработчика нет сервера игровых профилей. Он не продаёт данные игроков.</p>
+    <h2>Возрастная группа</h2>
+    <p>При первом запуске выберите группу или пропустите вопрос. Точная дата рождения и имя не нужны. Выбор хранится только на устройстве. Игра не передаёт его разработчику или Google.</p>
+    <p>До 13 лет и при пропуске вопроса доступны кампания и награды за игру. Платные товары скрыты, магазин не подключается. Кнопка почты есть только у взрослых.</p>
+    <h2>Прогресс на устройстве</h2>
+    <p>Уровни, звёзды, рыбки, тренировки, снаряжение и настройки хранятся в файлах игры вместе с предыдущей копией профиля. Эти данные нужны, чтобы продолжить игру. Они остаются до перезаписи или удаления.</p>
+    <p>В версии 3.5 нет автовхода в Google Play Игры и облачных сохранений. На другое устройство прогресс не переносится.</p>
+    <h2>Покупки по желанию</h2>
+    <p>В версии Google Play игрокам от 13 лет доступны разовые покупки. Для прохождения кампании они не обязательны. Только после запроса цен или восстановления товаров игра подключается к Google Play. В этом сеансе она может повторно запросить покупки при возврате в игру.</p>
+    <p>При оплате действуют настройки семейного одобрения Google Play. В демоверсии деньги не списываются.</p>
+    <h2>Проверка покупки</h2>
+    <p>Google Play обрабатывает оплату. Игра получает идентификатор товара, статус, подпись и токен покупки. Подпись проверяется на устройстве. Игра подтверждает покупку в Google Play с помощью токена и восстанавливает купленные товары.</p>
+    <p>Платёжные реквизиты и пароль Google игре недоступны. Игра не записывает токены в профиль. Права на товары проверяются заново при подключении к магазину.</p>
+    <h2>Диагностика магазина</h2>
+    <p>Библиотека Google Play Billing может передавать Google сведения об успешных и неудачных запросах к магазину и об ошибках подключения. Это помогает выявить и исправить неполадки. Для связи с сервисами Google используются защищённые соединения. Хранение журналов регулируется правилами Google.</p>
+    <p>Пробный бой доступен без подключения к магазину. Он не даёт наград или прав на товары.</p>
+    <h2>Помощь и связь</h2>
+    <p>Политику можно прочитать в игре без интернета. Взрослый может открыть почтовое приложение и сам отправить письмо. Детям лучше попросить взрослого связаться с поддержкой.</p>
+    <p>Разработчик получает через Gmail адрес отправителя, сообщение и выбранные им вложения. Они нужны для ответа и хранятся, пока это необходимо для решения вопроса или по закону. Не присылайте пароли и банковские данные.</p>
+    <h2>Как удалить данные</h2>
+    <p>Очистка данных игры в Android или удаление игры стирает локальный выбор возраста и прогресс. Прогресс восстановить нельзя. Удаление игры не отменяет покупки и не удаляет заказы в Google Play. Сроки хранения этих данных определяет Google.</p>
+    <p>Для вопросов о данных или удаления переписки напишите разработчику с адреса, с которого обращались в поддержку.</p>
+    <p>devkondrashin@gmail.com</p>
+    <h2>Предыдущая версия 3.4</h2>
+    <p>В сборке Google Play 3.4 (6) возраст не запрашивался. Магазин мог автоматически запрашивать цены и сведения о покупках при запуске и возврате в игру. Автовхода в Play Игры и облачной синхронизации в этом пакете не было. Кнопки связи и внешние ссылки в прежней версии открывали браузер или почтовое приложение по нажатию. Сайты могли получать IP-адрес и данные браузера по своим правилам.</p>
+    <h2>При чтении на сайте</h2>
+    <p>Эта страница размещена на GitHub Pages. В целях безопасности хостинг регистрирует IP-адрес посетителя. Встроенный в игру текст версии 3.5 открывается без запроса к сайту.</p>
+    <p>Подробнее о работе сервисов можно узнать в <a href="https://policies.google.com/privacy?hl=ru">политике Google</a> и <a href="https://docs.github.com/ru/site-policy/privacy-policies/github-general-privacy-statement">политике GitHub</a>.</p>
   </article>
   <article id="en" lang="en">
     <a href="#ru" lang="ru" hreflang="ru">Читать на русском</a>
     <h1>Kitten Watch <span>Privacy Policy</span></h1>
-    <time datetime="2026-12-12">December 12, 2026</time>
-    <p>Nikolay Kondrashin develops Kitten Watch (Муркин дозор, ru.kava.catcatgo). For privacy questions, email <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
-    <p>You can play the campaign without creating an account with the developer. The game has no ads. The developer does not run a game profile server or sell player data.</p>
-    <h2>Data on your device</h2>
-    <p>The game saves stages, stars, fish, training, gear, character choices and preferences so you can continue playing. The profile and a previous copy stay in app storage until overwritten or deleted. To remove them, clear the app’s storage in Android settings or uninstall the game. Doing so erases any progress you have not synced.</p>
-    <h2>Google Play purchases</h2>
-    <p>In versions with a connected store, the game asks Google Play for prices and owned items, including when you return to the game. Google handles payment. The game receives a product ID, status, digital signature and purchase token to verify purchases on the device, acknowledge them with Google Play and restore access to items.</p>
-    <p>The game does not receive your card number or Google password or save purchase tokens to your profile file. Uninstalling the game does not delete your Google Play orders. Google determines how long it keeps transaction records.</p>
-    <h2>Google Play Games saves</h2>
-    <p>This section applies to versions that include Google Play Games. The service may sign you in automatically, process your gamer name, avatar and player ID, and collect diagnostics and service usage statistics. The game stores a hash of the player ID on your device to match saves to the right player.</p>
-    <p>If you enable sync, the game sends your campaign progress, stars, fish, training, selected looks and boosts, inventory, equipped items, item locks and shards to Google over an encrypted connection. This lets you continue on another device. Cloud saves exclude purchase tokens and sound settings.</p>
-    <p>Turning off sync stops updates to the cloud save. To delete your progress, turn off sync on all your devices, clear local storage and <a href="https://support.google.com/googleplay/answer/9130646?hl=en">delete this game’s data in your Play Games profile</a>. Google processes service data under its <a href="https://policies.google.com/privacy?hl=en">Privacy Policy</a>.</p>
-    <h2>External sites and email</h2>
-    <p>External links open only when you tap them. Each site may receive your IP address and browser details under its own policies. Where available, the Boosty link lets you support the developer voluntarily. It grants no in-game items or advantages.</p>
-    <p>If you email the developer, Gmail delivers your email address, message and attachments. The developer uses this information to respond and keeps it as long as needed to resolve your request or meet legal obligations. To request deletion of your correspondence, write from the same address. Please leave out passwords and payment details.</p>
+    <time datetime="2026-12-12">12 December 2026</time>
+    <h2>Who handles your data</h2>
+    <p>Nikolay Kondrashin develops Kitten Watch (Муркин дозор, ru.kava.catcatgo). This policy describes version 3.5. Differences for version 3.4 are listed below.</p>
+    <p>No account is needed to play the campaign. The game has no ads, advertising ID access or gameplay analytics. The developer runs no server for player profiles and does not sell player data.</p>
+    <h2>Age group</h2>
+    <p>At first launch, choose an age group or skip the question. No name or date of birth is required. The choice stays on the device. The game does not send it to the developer or Google.</p>
+    <p>Players under 13 and those who skip can play the campaign and earn rewards. Paid items are hidden and the store stays disconnected. Only adults see an email button.</p>
+    <h2>Progress on your device</h2>
+    <p>Stages, stars, fish, training, equipment and settings are kept in the game’s files along with a previous profile copy. These records let you resume playing. They remain until replaced or deleted.</p>
+    <p>Version 3.5 has no automatic Google Play Games sign-in or cloud saves. Progress does not transfer to another device.</p>
+    <h2>Optional purchases</h2>
+    <p>In the Google Play version, players aged 13 and up can make one-time purchases. Purchases are optional throughout the campaign. The game connects to Google Play only after a request to check prices or restore items. It may check purchases again on return during that session.</p>
+    <p>Google Play family approval settings apply at checkout. The demo does not charge money.</p>
+    <h2>Purchase verification</h2>
+    <p>Google Play handles payment. The game receives the product ID, status, signature and purchase token. It checks signatures on the device and uses the token to acknowledge purchases with Google Play and restore items.</p>
+    <p>The game has no access to payment details or Google passwords. It does not save tokens in your profile. Ownership is checked again when connecting to the store.</p>
+    <h2>Store diagnostics</h2>
+    <p>Google Play Billing may send Google information on successful and failed store requests and connection errors. This helps diagnose and resolve problems. Communication with Google services uses secure connections. Google’s policies govern how long these logs are kept.</p>
+    <p>Practice battles work without connecting to the store. They grant no rewards or ownership.</p>
+    <h2>Contacting support</h2>
+    <p>You can read this policy offline. Adults can open their email app and choose to send a message. Children should ask an adult to contact support.</p>
+    <p>The developer receives your email address, message and any attachments you choose to send via Gmail. These are used to reply and kept for as long as needed to resolve the issue or meet legal requirements. Never send passwords or banking details.</p>
+    <h2>How to delete data</h2>
+    <p>Clearing app data in Android or uninstalling the game removes your age choice and local progress. Lost progress cannot be recovered. Uninstalling does not cancel purchases or erase Google Play orders. Google determines how long it keeps those records.</p>
+    <p>To ask about data or request deletion of support messages, contact the developer from the same email address.</p>
+    <p>devkondrashin@gmail.com</p>
+    <h2>Previous version 3.4</h2>
+    <p>Google Play build 3.4 (6) did not ask for an age group. It could automatically request prices and purchases at launch and on return. It did not include Play Games sign-in or cloud sync. In the previous version, tapping external links and contact buttons could open the browser or email app. Websites could receive an IP address and browser information under their own policies.</p>
+    <h2>Reading this page online</h2>
+    <p>GitHub Pages hosts this page and logs visitors’ IP addresses for security. The text built into version 3.5 opens without contacting this site.</p>
+    <p>For more details, see the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
   </article>
 </main>
 </body>
