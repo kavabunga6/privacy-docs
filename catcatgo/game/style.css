@@ -23,14 +23,12 @@ a { color:var(--link); font-weight:800; text-decoration-thickness:.08em; text-un
 a:hover { text-decoration-thickness:.15em }
 a:focus-visible { outline:3px solid var(--link); outline-offset:4px }
 ::selection { background:var(--select); color:var(--ink) }
-#ru { position:absolute; top:0 }
-#ru:not(:target) ~ main .ru, #ru:target ~ main .en { display:none }
 main {
-  display:grid; align-content:center; min-height:100dvh;
-  max-width:68rem; padding:clamp(1.4rem,4vw,3rem) clamp(1.15rem,5vw,3.8rem);
-  grid-template-columns:minmax(0,1fr) clamp(15rem,27vw,19.5rem);
-  grid-template-areas:"head shot" "intro shot" "games shot" "links shot";
-  column-gap:clamp(2.4rem,7vw,5.8rem); row-gap:clamp(1.5rem,3vw,2.15rem); margin-inline:auto;
+  display:grid; max-width:70rem; margin-inline:auto;
+  padding:clamp(1.25rem,4vw,3rem) clamp(1.15rem,5vw,3.8rem);
+  grid-template-columns:minmax(0,1fr) clamp(15rem,28vw,20.5rem);
+  grid-template-areas:"head shot" "intro shot" "guide shot" "answers press" "links links";
+  column-gap:clamp(2rem,6vw,5rem); row-gap:clamp(1.5rem,3vw,2.25rem);
 }
 header { grid-area:head; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.9rem }
 header img { display:block; width:clamp(4rem,7.5vw,5.5rem); height:auto; border-radius:24% }
@@ -41,25 +39,48 @@ nav a {
 }
 nav a:hover { background:var(--select) }
 nav a:active { transform:scale(.97) }
-#ru:not(:target) ~ main a[href="#en"], #ru:target ~ main a[href="#ru"] { background:var(--active); color:var(--selected) }
+nav a[aria-current] { background:var(--active); color:var(--selected) }
 .intro { grid-area:intro }
-.intro p { font-size:clamp(1.15rem,1.7vw,1.33rem); margin-top:1rem }
-.games { grid-area:games; padding-top:clamp(1.45rem,3vw,2rem); border-top:1px solid var(--stroke) }
-.games p { margin-top:.8rem }
-footer { grid-area:links; align-self:end; display:grid; gap:.25rem; justify-items:start }
-footer p { font-size:.99rem }
-footer a { display:inline-flex; align-items:center; min-height:2.75rem; max-width:100% }
-footer a span { min-width:0 }
+.genre { font-size:1.04rem; font-weight:850; color:var(--link); margin-bottom:.45rem }
+.lead { font-size:clamp(1.16rem,1.65vw,1.32rem); margin-block:1rem 1.4rem }
+.actions { display:flex; flex-wrap:wrap; gap:.75rem; align-items:stretch }
+.actions a {
+  display:flex; align-items:center; justify-content:center; gap:.5rem;
+  padding:.72rem 1.15rem; min-height:3.25rem; max-width:100%; border:2px solid var(--active);
+  border-radius:1rem; text-decoration:none; text-align:center; line-height:1.23; font-weight:900;
+}
+.install { color:var(--selected); background:var(--active) }
+.install:hover, .trailer:hover { box-shadow:0 .25rem .75rem var(--shadow) }
+.trailer svg { width:1em; height:1em; flex:none; fill:currentColor }
+.terms { margin-top:.8rem; font-size:.96rem }
+.guide, .answers, aside, footer { padding-top:clamp(1.4rem,3vw,2rem); border-top:1px solid var(--stroke) }
+.guide { grid-area:guide }
+.guide p, .answers p { margin-top:.75rem }
+strong { font-weight:850; color:var(--ink) }
+.answers { grid-area:answers }
+h3 { margin:1.4rem 0 0; font-size:1.17rem; font-weight:850; line-height:1.23; text-wrap:pretty }
+.again, aside a, footer a { display:inline-flex; align-items:center; min-height:2.75rem; max-width:100% }
+.again { margin-top:1rem }
+aside { grid-area:press; display:grid; align-content:start; justify-items:start }
+aside a:first-of-type { margin:1.25rem 0 .75rem; border-radius:1rem }
+aside img, figure img { width:100%; height:auto; display:block; border-radius:inherit }
 figure { grid-area:shot; align-self:center; justify-self:center; width:100% }
-figure img { width:100%; height:auto; display:block; border-radius:1.7rem; box-shadow:0 1.35rem 3.2rem var(--shadow) }
-@media (max-width:49rem) {
-  main { max-width:39rem; grid-template-columns:minmax(0,1fr); grid-template-areas:"head" "intro" "games" "links" "shot"; padding-block:1.25rem 2.8rem }
+figure a { display:block; border-radius:1.7rem; box-shadow:0 1.35rem 3.2rem var(--shadow) }
+footer { grid-area:links; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.25rem 1.5rem; font-size:1rem }
+footer a span { min-width:0 }
+@media (max-width:57rem) {
+  main { max-width:40rem; grid-template-columns:minmax(0,1fr); grid-template-areas:"head" "intro" "shot" "guide" "answers" "press" "links" }
   nav a { padding-inline:.65rem }
   figure { width:min(80%,18rem) }
-  .intro p { margin-top:.8rem }
-  footer { gap:0 }
+  aside a:first-of-type { max-width:min(100%,21rem) }
+  footer { display:grid; grid-template-columns:minmax(0,1fr); justify-items:start; gap:0 }
+}
+@media (max-width:34rem) {
+  .actions { display:grid; grid-template-columns:minmax(0,1fr); grid-auto-rows:1fr }
+  .actions a { padding-inline:.65rem }
+  .terms { text-align:center; text-wrap:balance }
+  h1 { font-size:clamp(2rem,10vw,3.25rem) }
 }
 @media (prefers-reduced-motion:reduce) { nav a { transition:none } }
-@media (forced-colors:active) { nav a { outline:1px solid LinkText } }
+@media (forced-colors:active) { nav a, .actions a { outline:1px solid LinkText } }
 @font-face { font-family:Nunito; font-weight:200 1000; font-display:swap; src:url("Nunito.ttf") format("truetype") }
-.intro .name { font-size:1.04rem; font-weight:800; margin-top:.5rem; color:var(--link) }
