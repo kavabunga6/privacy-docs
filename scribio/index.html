@@ -102,7 +102,7 @@
     <header class="hero">
       <div class="brand"><span class="brand-mark" aria-hidden="true">◖◗</span> Scribio</div>
       <h1>Scribio — Privacy Policy / Политика конфиденциальности</h1>
-      <p class="meta">Effective date / Дата вступления в силу: 22 November 2026 / 22 ноября 2026 г.</p>
+      <p class="meta">Effective date / Дата вступления в силу: 26 December 2026 / 26 декабря 2026 г.</p>
       <p class="meta">Published page / Опубликованная страница: <a href="https://kavabunga6.github.io/privacy-docs/scribio/">https://kavabunga6.github.io/privacy-docs/scribio/</a></p>
       <nav class="language-nav" aria-label="Choose language / Выберите язык">
         <a href="#english" lang="en">English</a>
@@ -115,29 +115,31 @@
 
       <section class="topic">
         <h3>Developer and contact</h3>
-        <p>Scribio (<code>ru.kava.voicer</code>) is an Android speech-to-text app developed by Nikolay Kondrashin (<a href="https://github.com/kavabunga6">@kavabunga6</a>). For privacy questions, email <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
+        <p>Scribio (<code>ru.kava.voicer</code>) is an Android speech-to-text app developed by Nikolay Kondrashin. For privacy questions, email <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
       </section>
 
       <section class="topic">
         <h3>What the app accesses and stores</h3>
         <p>Scribio records audio when you start a recording. You can also choose an audio file or send one to Scribio from another app. The app copies imported audio into its private storage. It stores the recording title, date, duration, audio file, and transcript on your device, and transcribes speech there using a local model. The developer does not receive your audio or transcripts. Scribio has no account, advertising, analytics, crash-reporting SDK, or developer-operated cloud service.</p>
-        <p>The app also stores settings on your device, including theme, languages, selected speech model, and any folder-monitoring choices.</p>
+        <p>Drafts, timestamps, edit history, bookmarks and playback positions stay on your device. Scribio also stores your theme, language, model and folder settings locally.</p>
         <p>When you start recording, Scribio uses an Android microphone foreground service so capture can continue if you lock the screen or switch apps. Android may still interrupt the service or recording. In that case Scribio attempts to retain the available local audio and warns if the file duration differs from the earlier estimate; it cannot guarantee that every part of the recording was saved.</p>
       </section>
 
       <section class="topic">
         <h3>Optional folder monitoring</h3>
-        <p>If you select a folder for automatic import, you grant Scribio read access to that folder. The app checks it and its subfolders when opened and periodically in the background (about every 15 minutes). It copies new audio files into its private storage and, if the automatic transcription option is on, transcribes those copies on your device. It does not delete the original files. Turning off folder monitoring stops future scans and releases the folder permission; previously imported copies remain until you delete them in Scribio or clear its data.</p>
+        <p>If you select a folder for automatic import, you grant Scribio read access to that folder. The app checks it and its subfolders when opened and periodically in the background (about every 15 minutes). It copies new audio files into its private storage and, if the automatic transcription option is on, transcribes those copies on your device. It does not delete the original files. Turning off monitoring stops scans and releases folder access. Previously imported copies stay in your library.</p>
       </section>
 
       <section class="topic">
         <h3>Internet and external services</h3>
         <p>Scribio connects to <a href="https://huggingface.co/">Hugging Face</a> if you choose to download one of the listed optional transcription models or the multilingual voice pack. You can also enter a direct HTTPS link to a compatible Whisper model; Scribio then downloads it from the host you chose. The selected host and its delivery providers may receive ordinary request information, such as your IP address and the requested URL, under their own privacy terms. <a href="https://huggingface.co/privacy">Hugging Face's privacy terms</a> apply to downloads from that service. Scribio does not send audio, transcripts, or app settings with a model request. The bundled transcription model and models imported from your own files work without a download. Downloaded models stay in private app storage until you delete them or clear app data. The optional voice pack is about 145 MB and is verified before installation.</p>
         <p>Scribio does not automatically share your audio or transcripts. If you tap <strong>Copy</strong>, Android receives the transcript in its clipboard; if you tap <strong>Share</strong>, the transcript is passed to the app you select. The handling of copied or shared text depends on Android and that other app.</p>
-        <p>If you tap <strong>Save original audio</strong>, Android asks where to save a copy of the recording. The destination may be a local folder or a storage provider you choose; that provider handles the exported copy under its own terms. The recording inside Scribio stays in place.</p>
+        <p>You can save a copy of the original audio or export a transcript as TXT, DOCX or PDF. Transcripts with timestamps can also be exported as SRT or VTT subtitles. On request, Scribio creates a ZIP backup of your active library, including audio, transcripts, timestamps, drafts, saved edit history and bookmarks. The backup excludes items in Trash.</p>
+        <p>You choose where Android saves these files. If you choose cloud storage, the provider handles the copies under its own terms. Exporting leaves the original recording unchanged.</p>
         <p>If you request speech playback, including <strong>Transcribe and speak</strong>, and have downloaded the optional multilingual voice pack, Scribio synthesizes the transcript on your device. No text or audio is sent to the voice model host during playback. Otherwise, Scribio passes the text to the text-to-speech engine installed on your device and selects a voice that the engine marks as usable without a network connection. That engine's handling of the text depends on its provider and settings. Scribio does not send it to a developer-operated service.</p>
         <p>The downloaded voice saves synthesized playback audio in the app's private temporary cache so you can replay the same text without processing it again. Re-transcribing clears that cached audio. Android may also clear temporary cache when it needs space.</p>
-        <p>The About screen links to <a href="https://github.com/kavabunga6">GitHub</a> and, outside Google Play builds, optional <a href="https://boosty.to/kavabunga6">Boosty support</a>. The rating action opens the app's store page. These destinations open only when you tap them; Scribio adds no audio, transcript, settings, or tracking identifiers to their URLs. The destination may receive ordinary request information under its own privacy terms. Boosty support is voluntary and separate from technical support.</p>
+        <p>In the Google Play version, you can support development with a one-time purchase. All features remain free. When you return to the app, Scribio checks Google Play for unfinished purchases. When you open Settings, it asks for the local price. Google Play handles payment. Scribio uses the product ID, purchase status and purchase token in memory to complete the transaction. It does not receive your card details or send recordings or transcripts to the store.</p>
+        <p>In versions distributed outside Google Play, the About screen includes a link for optional <a href="https://boosty.to/kavabunga6">Boosty support</a>. The rating action opens the app's store page. These destinations open only when you tap them; Scribio adds no audio, transcript, settings, or tracking identifiers to their URLs. The destination may receive ordinary request information under its own privacy terms. Boosty support is voluntary and separate from technical support.</p>
       </section>
 
       <section class="topic">
@@ -145,15 +147,16 @@
         <ul>
           <li><strong>Microphone:</strong> records audio when you ask the app to record.</li>
           <li><strong>Selected folder access:</strong> reads a folder you choose for optional automatic import.</li>
-          <li><strong>Internet:</strong> downloads an optional model when you request it.</li>
+          <li><strong>Internet:</strong> supports optional model and voice downloads and, in the Google Play version, purchase checks and payments.</li>
           <li><strong>Notifications and foreground service:</strong> support a recording that you started and long transcription tasks in the background. When notification permission and system settings allow, they show recording status and transcription progress or completion. Android also provides a microphone-use indicator.</li>
         </ul>
-        <p>Audio, transcripts, and settings are held in Android's private app storage. Android backup is disabled for Scribio. Model downloads use HTTPS. Scribio does not sell your data.</p>
+        <p>Audio, transcripts, and settings are held in Android's private app storage. Automatic Android backup is disabled for Scribio. Model downloads use HTTPS. Scribio does not sell your data.</p>
       </section>
 
       <section class="topic">
         <h3>Retention and deletion</h3>
-        <p>Recordings, transcripts, settings, and downloaded models remain on your device until you delete them or clear the app's data. Deleting a recording in Scribio removes its local audio copy and transcript. Uninstalling Scribio removes its private app storage. Original audio files outside Scribio and any text you copied or shared must be managed in their respective locations. Since the developer does not receive app content, there is no server-side copy of it to delete.</p>
+        <p>When you move a recording to Trash, you can restore it with its transcript and edits for 30 days. After that, Scribio automatically deletes the local recording and associated data the next time the app starts or you open Trash.</p>
+        <p>Clearing app data or uninstalling Scribio removes all private app data, including Trash, settings and downloaded models. Original files outside Scribio, exported files and ZIP backups remain until you delete them separately. Manage copied or shared text in the apps where you saved or sent it. The developer keeps no server copy of your recordings or transcripts.</p>
       </section>
 
       <section class="topic">
@@ -167,29 +170,31 @@
 
       <section class="topic">
         <h3>Разработчик и контакт</h3>
-        <p>Scribio (<code>ru.kava.voicer</code>) — приложение для расшифровки речи на Android. Разработчик — Николай Кондрашин (<a href="https://github.com/kavabunga6">@kavabunga6</a>). По вопросам конфиденциальности: <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
+        <p>Scribio (<code>ru.kava.voicer</code>) — приложение для расшифровки речи на Android. Разработчик — Николай Кондрашин. По вопросам конфиденциальности: <a href="mailto:devkondrashin@gmail.com">devkondrashin@gmail.com</a>.</p>
       </section>
 
       <section class="topic">
         <h3>Какие данные приложение использует и хранит</h3>
         <p>Scribio записывает звук, когда вы запускаете запись. Вы также можете выбрать аудиофайл или передать его из другого приложения. Импортированный файл копируется в закрытое хранилище Scribio. Название, дата, длительность записи, аудиофайл и текст расшифровки хранятся на устройстве. Расшифровка выполняется локальной моделью. Разработчик не получает ваши аудиозаписи и расшифровки. В Scribio нет аккаунта, рекламы, аналитики, SDK отчётов о сбоях или облачного сервиса разработчика.</p>
-        <p>Настройки также хранятся на устройстве: тема, языки, выбранная модель и параметры наблюдения за папкой.</p>
+        <p>Черновики, метки времени, история правок, закладки и позиция воспроизведения хранятся на устройстве. Там же Scribio сохраняет настройки темы, языков, модели и наблюдения за папкой.</p>
         <p>После запуска записи Scribio использует фоновую службу Android с доступом к микрофону, чтобы запись могла продолжаться при блокировке экрана или переходе в другое приложение. Android всё равно может прервать работу службы или запись. В таком случае Scribio пытается сохранить доступное локальное аудио и предупреждает, если длительность файла расходится с прежней оценкой; сохранение всей записи не гарантируется.</p>
       </section>
 
       <section class="topic">
         <h3>Необязательное наблюдение за папкой</h3>
-        <p>Если вы выбираете папку для автоматического импорта, вы предоставляете Scribio доступ к ней на чтение. Приложение проверяет папку и её подпапки при открытии и периодически в фоне (примерно каждые 15 минут). Новые аудиофайлы копируются в закрытое хранилище приложения и, если включена соответствующая опция, расшифровываются на устройстве. Исходные файлы не удаляются. При отключении наблюдения дальнейшие проверки прекращаются, а доступ к папке отзывается. Ранее импортированные копии остаются до удаления в Scribio или очистки данных приложения.</p>
+        <p>Если вы выбираете папку для автоматического импорта, вы предоставляете Scribio доступ к ней на чтение. Приложение проверяет папку и её подпапки при открытии и периодически в фоне (примерно каждые 15 минут). Новые аудиофайлы копируются в закрытое хранилище приложения и, если включена соответствующая опция, расшифровываются на устройстве. Исходные файлы не удаляются. При отключении наблюдения дальнейшие проверки прекращаются, а доступ к папке отзывается. Ранее импортированные копии остаются в библиотеке.</p>
       </section>
 
       <section class="topic">
         <h3>Интернет и внешние сервисы</h3>
         <p>Scribio обращается к <a href="https://huggingface.co/">Hugging Face</a>, если вы решите скачать одну из предложенных дополнительных моделей расшифровки или многоязычный голосовой пакет. Вы также можете указать прямую HTTPS-ссылку на совместимую модель Whisper; тогда Scribio скачает файл с выбранного вами сайта. Этот сайт и его поставщики доставки файлов могут получить обычные данные запроса, например ваш IP-адрес и запрошенный URL, и обрабатывают их по своим правилам. При загрузке с Hugging Face действуют <a href="https://huggingface.co/privacy">его правила конфиденциальности</a>. Scribio не отправляет аудио, расшифровки и настройки вместе с запросом модели. Встроенная модель и модели, импортированные из ваших файлов, работают без скачивания. Загруженные модели хранятся в закрытом хранилище приложения до удаления или очистки его данных. Необязательный голосовой пакет занимает около 145 МБ и проходит проверку целостности перед установкой.</p>
         <p>Scribio не передаёт аудио или расшифровки автоматически. При нажатии <strong>«Копировать»</strong> текст помещается в системный буфер обмена Android. При нажатии <strong>«Поделиться»</strong> текст передаётся выбранному вами приложению. Дальнейшая обработка скопированного или отправленного текста зависит от Android и другого приложения.</p>
-        <p>При нажатии <strong>«Сохранить исходное аудио»</strong> Android предложит выбрать место для копии записи. Это может быть папка на устройстве или выбранное вами хранилище; обработка экспортированной копии зависит от его правил. Запись внутри Scribio останется на месте.</p>
+        <p>Вы можете сохранить копию исходного аудио или экспортировать расшифровку в TXT, DOCX или PDF. Для текста с метками времени доступны и субтитры в формате SRT или VTT. По вашему запросу Scribio создаёт ZIP-архив библиотеки с аудио, расшифровками, метками времени, черновиками, сохранённой историей правок и закладками. Записи из корзины в архив не попадают.</p>
+        <p>Вы сами выбираете, где Android сохранит файлы. Если вы выберете облачное хранилище, его владелец обработает копии по своим правилам. При экспорте исходная запись остаётся без изменений.</p>
         <p>Если вы запускаете озвучивание, в том числе действие <strong>«Расшифровать и озвучить»</strong>, и скачали многоязычный голосовой пакет, Scribio синтезирует речь на устройстве. Во время озвучивания текст и звук не передаются сайту модели. Иначе Scribio передаёт текст установленному на устройстве движку синтеза речи и выбирает голос, который движок помечает как работающий без сети. Обработка текста этим движком зависит от его поставщика и настроек. Scribio не отправляет текст в сервис разработчика.</p>
         <p>Скачанный голос сохраняет созданный звук во временном закрытом кэше приложения, чтобы повторно воспроизводить тот же текст без нового синтеза. Повторная расшифровка удаляет этот кэш. Android также может очищать временный кэш при нехватке места.</p>
-        <p>В разделе «О приложении» есть ссылки на <a href="https://github.com/kavabunga6">GitHub</a> и, вне сборки Google Play, на <a href="https://boosty.to/kavabunga6">добровольную поддержку через Boosty</a>. Кнопка оценки открывает страницу приложения в магазине. Эти страницы открываются только после вашего нажатия; Scribio не добавляет в ссылки аудио, расшифровки, настройки или идентификаторы отслеживания. Сайт назначения может получить обычные данные запроса и применяет собственные правила конфиденциальности. Поддержка на Boosty добровольна и не заменяет техническую поддержку.</p>
+        <p>В версии из Google Play можно поддержать разработку разовой покупкой. Все функции остаются бесплатными. Когда вы возвращаетесь в приложение, Scribio проверяет в Google Play, есть ли незавершённые покупки. При открытии настроек приложение запрашивает цену для вашего региона. Оплату проводит Google Play. Для завершения покупки Scribio обрабатывает в памяти идентификатор товара, статус и токен покупки. Приложение не получает данные вашей карты и не передаёт магазину записи или расшифровки.</p>
+        <p>В версиях Scribio, установленных не из Google Play, в разделе «О приложении» есть ссылка на <a href="https://boosty.to/kavabunga6">добровольную поддержку через Boosty</a>. Кнопка оценки открывает страницу приложения в магазине. Эти страницы открываются только после вашего нажатия; Scribio не добавляет в ссылки аудио, расшифровки, настройки или идентификаторы отслеживания. Сайт назначения может получить обычные данные запроса и применяет собственные правила конфиденциальности. Поддержка на Boosty добровольна и не заменяет техническую поддержку.</p>
       </section>
 
       <section class="topic">
@@ -197,15 +202,16 @@
         <ul>
           <li><strong>Микрофон:</strong> запись звука по вашему запросу.</li>
           <li><strong>Доступ к выбранной папке:</strong> чтение файлов для необязательного автоматического импорта.</li>
-          <li><strong>Интернет:</strong> загрузка дополнительной модели по вашему запросу.</li>
+          <li><strong>Интернет:</strong> загрузка моделей и голосового пакета по вашему запросу, а в версии Google Play также проверка покупок и оплата.</li>
           <li><strong>Уведомления и фоновая служба:</strong> поддерживают уже начатую запись и длительную расшифровку в фоне. Если разрешены уведомления и позволяют системные настройки, они показывают состояние записи и ход или завершение расшифровки. Android также показывает системную индикацию использования микрофона.</li>
         </ul>
-        <p>Аудио, расшифровки и настройки находятся в закрытом хранилище приложения Android. Резервное копирование Android для Scribio отключено. Модели загружаются по HTTPS. Scribio не продаёт ваши данные.</p>
+        <p>Аудио, расшифровки и настройки находятся в закрытом хранилище приложения Android. Автоматическое резервное копирование средствами Android для Scribio отключено. Модели загружаются по HTTPS. Scribio не продаёт ваши данные.</p>
       </section>
 
       <section class="topic">
         <h3>Срок хранения и удаление</h3>
-        <p>Записи, расшифровки, настройки и загруженные модели остаются на устройстве, пока вы не удалите их или не очистите данные приложения. Удаление записи в Scribio удаляет её локальную копию и расшифровку. Удаление Scribio удаляет его закрытое хранилище. Исходные аудиофайлы вне Scribio и текст, который вы скопировали или отправили, нужно удалять в соответствующих местах. Разработчик не получает содержимое приложения, поэтому серверной копии для удаления нет.</p>
+        <p>Когда вы перемещаете запись в корзину, её можно восстановить вместе с расшифровкой и правками в течение 30 дней. По истечении этого срока Scribio автоматически удалит локальную запись и связанные с ней данные при следующем запуске приложения или открытии корзины.</p>
+        <p>При очистке данных или удалении приложения стирается всё его закрытое хранилище, включая корзину, настройки и загруженные модели. Исходные файлы за пределами Scribio, экспортированные файлы и ZIP-архивы сохраняются, пока вы не удалите их отдельно. Скопированный или отправленный текст нужно удалять в соответствующих приложениях. Разработчик не хранит на сервере копии ваших записей и расшифровок.</p>
       </section>
 
       <section class="topic">
